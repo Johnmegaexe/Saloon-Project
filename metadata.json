@@ -1,0 +1,6 @@
+{
+  "name": "Saloon Glow",
+  "description": "Vibrant hair styling, classic shaving, beauty treatments, and nail & brow care salon with online appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
